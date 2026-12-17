@@ -1,0 +1,27 @@
+{
+  "name": "dsh-web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "The real DeepSeek Harness web UI, running entirely in a browser tab (official experimental Web Worker runtime), deployed as a static site.",
+  "scripts": {
+    "pack:image": "node scripts/pack-image.mjs",
+    "build": "node scripts/build.mjs",
+    "serve": "node scripts/serve.mjs",
+    "all": "node scripts/pack-image.mjs && node scripts/build.mjs",
+    "deploy:pages": "node scripts/deploy-pages.mjs",
+    "smoke": "node scripts/smoke.mjs"
+  },
+  "dependencies": {
+    "@deepseek-ai/dsh": "0.3.0-rc.4",
+    "@deepseek-ai/dsh-app-boot": "0.3.0-rc.4",
+    "@deepseek-ai/dsh-experimental-webworker-packer": "0.3.0-rc.4",
+    "@deepseek-ai/dsh-experimental-webworker-runtime": "0.3.0-rc.4",
+    "@deepseek-ai/dsh-official-bundles": "0.3.0-rc.4",
+    "@deepseek-ai/dsh-web-frontend": "0.3.0-rc.4"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.0",
+    "playwright-core": "1.66.0"
+  }
+}

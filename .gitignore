@@ -1,0 +1,7 @@
+node_modules/
+site/
+image/
+test-results/
+pages-deploy/
+*.log
+.DS_Store
